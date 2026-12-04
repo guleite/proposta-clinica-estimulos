@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clínica Estímulos | Reabilitação e estimulação cognitiva</title>
+  <meta name="description" content="Clínica multiprofissional de reabilitação e estimulação cognitiva para jovens, adultos e idosos. Avaliação neuropsicológica, telereabilitação, oficinas da memória e acompanhamento familiar.">
+  <meta name="theme-color" content="#18245E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2318245E'/%3E%3Cpath d='M18 40 L30 22 L46 30' stroke='%23D6DDF7' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='18' cy='40' r='6' fill='%23D6DDF7'/%3E%3Ccircle cx='30' cy='22' r='6' fill='%23D6DDF7'/%3E%3Ccircle cx='46' cy='30' r='7' fill='%23F08A24'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============ HEADER ============ -->
+<header class="top" id="top">
+  <div class="top__inner">
+    <a href="#top" class="brand" aria-label="Clínica Estímulos, início">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M14 42 L28 20 L48 30" />
+        <circle cx="14" cy="42" r="6" />
+        <circle cx="28" cy="20" r="6" />
+        <circle class="spark" cx="48" cy="30" r="7.5" />
+      </svg>
+      <span class="brand__name">Estímulos<small>reabilitação e estimulação cognitiva</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#fases">Para quem</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#experimente">Experimente</a>
+      <a href="#jornada">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <button class="btn btn--small btn--ink" data-open-flow>
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+      Agendar
+    </button>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__copy">
+    <p class="hero__kicker"><span class="dot"></span> Clínica multiprofissional em saúde cognitiva</p>
+    <h1>Cada estímulo abre um novo caminho para a mente.</h1>
+    <p class="hero__lead">Reabilitação e estimulação cognitiva para jovens, adultos e idosos. Avaliamos com cuidado, montamos um plano sob medida e acompanhamos cada conquista ao lado da família.</p>
+    <div class="hero__actions">
+      <button class="btn btn--spark" data-open-flow>Agendar uma conversa</button>
+      <a class="btn btn--ghost" href="#tratamentos">Ver tratamentos</a>
+    </div>
+    <ul class="hero__facts">
+      <li><strong>Presencial e on-line</strong><span>telereabilitação com o mesmo rigor</span></li>
+      <li><strong>Jovem, adulto e idoso</strong><span>planos para cada fase da vida</span></li>
+      <li><strong>Família junto</strong><span>orientação a cuidadores</span></li>
+    </ul>
+  </div>
+
+  <div class="hero__visual" aria-hidden="true">
+    <svg class="synapses" id="synapses"></svg>
+    <figure class="hero__photo">
+      <img src="https://images.unsplash.com/photo-1739932905525-e2cb4ff57b73?w=1100&q=80&auto=format&fit=crop" alt="">
+    </figure>
+    <figure class="hero__orb">
+      <img src="https://images.unsplash.com/photo-1707769775446-f5663e2f3936?w=500&q=80&auto=format&fit=crop" alt="">
+    </figure>
+    <span class="chip" data-x="4" data-y="14">Memória</span>
+    <span class="chip" data-x="-4" data-y="47">Atenção</span>
+    <span class="chip" data-x="8" data-y="82">Linguagem</span>
+    <span class="chip" data-x="80" data-y="6">Funções executivas</span>
+    <span class="chip" data-x="90" data-y="58">Raciocínio</span>
+    <span class="chip chip--spark" data-x="70" data-y="92">Autonomia</span>
+  </div>
+</section>
+
+<!-- ============ ESTIMULAR x REABILITAR ============ -->
+<section class="duo" aria-labelledby="duo-title">
+  <div class="wrap">
+    <h2 id="duo-title" class="duo__title">Duas frentes de cuidado, um mesmo objetivo: viver com mais autonomia.</h2>
+    <div class="duo__grid">
+      <article class="duo__card duo__card--a">
+        <svg class="duo__ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="6"/><circle cx="24" cy="24" r="14"/><circle cx="24" cy="24" r="22"/></svg>
+        <h3>Estimulação cognitiva</h3>
+        <p>Para manter e fortalecer o que a mente já faz bem. Atividades planejadas que exercitam memória, atenção e raciocínio, ajudam a prevenir o declínio e preservam a independência no dia a dia.</p>
+        <p class="duo__who">Indicada para prevenção, envelhecimento ativo e fases iniciais de queixas cognitivas.</p>
+      </article>
+      <article class="duo__card duo__card--b">
+        <svg class="duo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34 L18 22 L26 30 L42 12"/><path d="M32 12 H42 V22"/></svg>
+        <h3>Reabilitação cognitiva</h3>
+        <p>Para recuperar ou compensar funções afetadas. Treino estruturado e estratégias práticas depois de um AVC, de um traumatismo, de uma doença neurológica ou de um diagnóstico como o TDAH.</p>
+        <p class="duo__who">Indicada quando já existe uma perda ou dificuldade que interfere na rotina.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FASES DA VIDA ============ -->
+<section class="phases" id="fases" aria-labelledby="fases-title">
+  <div class="wrap">
+    <div class="phases__head">
+      <h2 id="fases-title">Um plano diferente para cada fase da vida.</h2>
+      <div class="phases__tabs" role="tablist" aria-label="Fase da vida">
+        <button role="tab" aria-selected="true" aria-controls="ph-jovem" id="tab-jovem">Jovem</button>
+        <button role="tab" aria-selected="false" aria-controls="ph-adulto" id="tab-adulto" tabindex="-1">Adulto</button>
+        <button role="tab" aria-selected="false" aria-controls="ph-idoso" id="tab-idoso" tabindex="-1">Idoso</button>
+        <span class="phases__ink" aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="phases__stage">
+      <article class="phase is-active" role="tabpanel" id="ph-jovem" aria-labelledby="tab-jovem">
+        <figure class="phase__img"><img src="https://images.unsplash.com/photo-1593698054469-2bb6fdf4b512?w=1200&q=80&auto=format&fit=crop" alt="Jovem concentrada escrevendo em um caderno ao lado do notebook" loading="lazy"></figure>
+        <div class="phase__body">
+          <h3>Quando a atenção e o aprendizado pedem apoio.</h3>
+          <p>Ajudamos adolescentes e jovens a entender como aprendem e a construir estratégias que funcionam na escola, na faculdade e na vida.</p>
+          <ul class="ticks">
+            <li>Dificuldades de atenção e concentração, incluindo TDAH</li>
+            <li>Desafios de aprendizagem e organização dos estudos</li>
+            <li>Planejamento, rotina e autonomia</li>
+            <li>Avaliação neuropsicológica para escola e diagnóstico</li>
+          </ul>
+        </div>
+      </article>
+      <article class="phase" role="tabpanel" id="ph-adulto" aria-labelledby="tab-adulto" hidden>
+        <figure class="phase__img"><img src="https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=1200&q=80&auto=format&fit=crop" alt="Homem de óculos pensativo, com a mão no queixo" loading="lazy"></figure>
+        <div class="phase__body">
+          <h3>Retomar o ritmo depois de uma mudança.</h3>
+          <p>Seja depois de um evento neurológico ou de uma fase de esquecimentos que preocupam, trabalhamos para devolver segurança ao trabalho e à rotina.</p>
+          <ul class="ticks">
+            <li>Reabilitação após AVC, traumatismo craniano e outras lesões</li>
+            <li>Queixas de memória e esquecimentos no dia a dia</li>
+            <li>Sequelas cognitivas depois de doenças ou internações</li>
+            <li>Foco, organização e funções executivas no trabalho</li>
+          </ul>
+        </div>
+      </article>
+      <article class="phase" role="tabpanel" id="ph-idoso" aria-labelledby="tab-idoso" hidden>
+        <figure class="phase__img"><img src="https://images.unsplash.com/photo-1768702321433-fe330d29f548?w=1200&q=80&auto=format&fit=crop" alt="Senhora de cabelos grisalhos sorrindo ao ar livre" loading="lazy"></figure>
+        <div class="phase__body">
+          <h3>Mente ativa, autonomia e alegria em cada dia.</h3>
+          <p>Para quem quer envelhecer com a cabeça em movimento e para famílias que acompanham um diagnóstico e precisam de orientação.</p>
+          <ul class="ticks">
+            <li>Prevenção do declínio cognitivo</li>
+            <li>Comprometimento cognitivo leve, Alzheimer e outras demências</li>
+            <li>Doença de Parkinson e condições neurológicas</li>
+            <li>Oficinas da memória em grupo e orientação a cuidadores</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRATAMENTOS ============ -->
+<section class="treat" id="tratamentos" aria-labelledby="treat-title">
+  <div class="wrap">
+    <div class="treat__head">
+      <h2 id="treat-title">Tratamentos e serviços</h2>
+      <p>Uma equipe multiprofissional que olha para a pessoa inteira: o cérebro, a rotina, as emoções e quem está por perto.</p>
+    </div>
+
+    <ul class="treat__list">
+      <li class="tr" data-img="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900&q=80&auto=format&fit=crop">
+        <button class="tr__row" aria-expanded="false">
+          <span class="tr__name">Avaliação neuropsicológica</span>
+          <span class="tr__tags">memória, atenção, linguagem</span>
+          <span class="tr__plus" aria-hidden="true"></span>
+        </button>
+        <div class="tr__more"><div>
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy">
+          <p>Entrevistas e testes padronizados mapeiam como a mente funciona hoje. O resultado orienta o diagnóstico, o tratamento e as decisões da família, da escola ou da equipe médica.</p>
+        </div></div>
+      </li>
+      <li class="tr" data-img="https://images.unsplash.com/photo-1714632428564-1e5c44d67263?w=900&q=80&auto=format&fit=crop">
+        <button class="tr__row" aria-expanded="false">
+          <span class="tr__name">Reabilitação cognitiva</span>
+          <span class="tr__tags">AVC, lesões, TDAH</span>
+          <span class="tr__plus" aria-hidden="true"></span>
+        </button>
+        <div class="tr__more"><div>
+          <img src="https://images.unsplash.com/photo-1714632428564-1e5c44d67263?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy">
+          <p>Treino estruturado das funções afetadas e estratégias compensatórias para o dia a dia, com metas claras e reavaliações periódicas.</p>
+        </div></div>
+      </li>
+      <li class="tr" data-img="https://images.unsplash.com/photo-1790469337057-7c831fc3ded2?w=900&q=80&auto=format&fit=crop">
+        <button class="tr__row" aria-expanded="false">
+          <span class="tr__name">Estimulação cognitiva</span>
+          <span class="tr__tags">prevenção, envelhecimento ativo</span>
+          <span class="tr__plus" aria-hidden="true"></span>
+        </button>
+        <div class="tr__more"><div>
+          <img src="https://images.unsplash.com/photo-1790469337057-7c831fc3ded2?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy">
+          <p>Jogos, desafios e atividades com propósito terapêutico para manter memória, atenção e raciocínio em movimento, individualmente ou em grupo.</p>
+        </div></div>
+      </li>
+      <li class="tr" data-img="https://images.unsplash.com/photo-1648737966762-1c8921f9b976?w=900&q=80&auto=format&fit=crop">
+        <button class="tr__row" aria-expanded="false">
+          <span class="tr__name">Telereabilitação</span>
+          <span class="tr__tags">sessões on-line</span>
+          <span class="tr__plus" aria-hidden="true"></span>
+        </button>
+        <div class="tr__more"><div>
+          <img src="https://images.unsplash.com/photo-1648737966762-1c8921f9b976?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy">
+          <p>O mesmo método do consultório, em casa. Ideal para quem mora longe, tem mobilidade reduzida ou precisa encaixar o tratamento na agenda.</p>
+        </div></div>
+      </li>
+      <li class="tr" data-img="https://images.unsplash.com/photo-1762955911431-4c44c7c3f408?w=900&q=80&auto=format&fit=crop">
+        <button class="tr__row" aria-expanded="false">
+          <span class="tr__name">Oficinas da memória</span>
+          <span class="tr__tags">grupos, convivência</span>
+          <span class="tr__plus" aria-hidden="true"></span>
+        </button>
+        <div class="tr__more"><div>
+          <img src="https://images.unsplash.com/photo-1762955911431-4c44c7c3f408?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy">
+          <p>Encontros que unem exercícios cognitivos, conversa e vínculo. Estimular a mente em grupo também cuida do humor e da vontade de participar.</p>
+        </div></div>
+      </li>
+      <li class="tr" data-img="https://images.unsplash.com/photo-1765896387387-0538bc9f997e?w=900&q=80&auto=format&fit=crop">
+        <button class="tr__row" aria-expanded="false">
+          <span class="tr__name">Orientação a famílias e cuidadores</span>
+          <span class="tr__tags">rotina em casa</span>
+          <span class="tr__plus" aria-hidden="true"></span>
+        </button>
+        <div class="tr__more"><div>
+          <img src="https://images.unsplash.com/photo-1765896387387-0538bc9f997e?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy">
+          <p>Quem convive com o paciente aprende a adaptar o ambiente, a comunicação e as tarefas para que a evolução continue fora da clínica.</p>
+        </div></div>
+      </li>
+      <li class="tr" data-img="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=900&q=80&auto=format&fit=crop">
+        <button class="tr__row" aria-expanded="false">
+          <span class="tr__name">Palestras e eventos</span>
+          <span class="tr__tags">empresas, escolas, grupos</span>
+          <span class="tr__plus" aria-hidden="true"></span>
+        </button>
+        <div class="tr__more"><div>
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=900&q=80&auto=format&fit=crop" alt="" loading="lazy">
+          <p>Conteúdo acessível sobre saúde do cérebro, memória e envelhecimento para empresas, escolas e comunidades.</p>
+        </div></div>
+      </li>
+    </ul>
+  </div>
+  <figure class="treat__float" aria-hidden="true"><img alt=""></figure>
+</section>
+
+<!-- ============ EXPERIMENTE (STROOP) ============ -->
+<section class="try" id="experimente" aria-labelledby="try-title">
+  <div class="wrap try__grid">
+    <div class="try__copy">
+      <h2 id="try-title">Sinta um estímulo na prática.</h2>
+      <p>Toque na <strong>cor da tinta</strong>, não na palavra escrita. Parece simples, mas o cérebro precisa frear a leitura automática para acertar. É atenção seletiva e controle inibitório em ação, duas funções que treinamos no consultório.</p>
+      <p class="try__note">Uma brincadeira de 20 segundos. Não substitui uma avaliação profissional.</p>
+    </div>
+
+    <div class="game" id="game">
+      <div class="game__bar">
+        <span>Acertos <b id="g-hit">0</b></span>
+        <span>Erros <b id="g-miss">0</b></span>
+        <span class="game__time"><i id="g-time"></i></span>
+      </div>
+      <div class="game__screen">
+        <div class="game__intro" id="g-intro">
+          <p class="game__demo"><span style="color:var(--g-orange)">AZUL</span></p>
+          <p>Aqui, a resposta certa é <b>laranja</b>.</p>
+          <button class="btn btn--spark" id="g-start">Começar desafio</button>
+        </div>
+        <p class="game__word" id="g-word" aria-live="polite" hidden></p>
+        <div class="game__end" id="g-end" hidden>
+          <p class="game__score" id="g-score"></p>
+          <p id="g-text"></p>
+          <div class="game__endbtns">
+            <button class="btn btn--ghost-light" id="g-again">Jogar de novo</button>
+            <button class="btn btn--spark" data-open-flow>Quero uma avaliação</button>
+          </div>
+        </div>
+      </div>
+      <div class="game__keys" id="g-keys">
+        <button data-c="azul" style="--c:var(--g-blue)" disabled>Azul</button>
+        <button data-c="laranja" style="--c:var(--g-orange)" disabled>Laranja</button>
+        <button data-c="verde" style="--c:var(--g-green)" disabled>Verde</button>
+        <button data-c="roxo" style="--c:var(--g-purple)" disabled>Roxo</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JORNADA ============ -->
+<section class="journey" id="jornada" aria-labelledby="jr-title">
+  <div class="wrap">
+    <h2 id="jr-title">Como é o caminho com a gente</h2>
+    <p class="journey__lead">Do primeiro contato à reavaliação, cada etapa tem um porquê e é combinada com você.</p>
+    <ol class="steps" id="steps">
+      <svg class="steps__line" aria-hidden="true"><path id="steps-path"/></svg>
+      <li class="step"><span class="step__n">1</span><div><h3>Primeira conversa</h3><p>Escutamos a história, as queixas e as expectativas, pelo WhatsApp ou na clínica.</p></div></li>
+      <li class="step"><span class="step__n">2</span><div><h3>Avaliação</h3><p>Entrevistas e testes desenham o perfil cognitivo e mostram onde concentrar esforços.</p></div></li>
+      <li class="step"><span class="step__n">3</span><div><h3>Plano individual</h3><p>Metas claras e mensuráveis, combinadas com o paciente e a família.</p></div></li>
+      <li class="step"><span class="step__n">4</span><div><h3>Sessões e estímulos</h3><p>Presencial, on-line ou em grupo, com atividades que continuam em casa.</p></div></li>
+      <li class="step"><span class="step__n">5</span><div><h3>Reavaliação</h3><p>Medimos a evolução e ajustamos a rota sempre que for preciso.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ COMUNIDADE / INSTAGRAM ============ -->
+<section class="community" aria-labelledby="com-title">
+  <div class="wrap community__grid">
+    <div class="community__mosaic" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1762955913084-96ea3f986468?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1678940807598-ded795803d85?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy">
+      <img src="https://images.unsplash.com/photo-1635772429028-f0375f2fbddb?w=600&q=80&auto=format&fit=crop" alt="" loading="lazy">
+    </div>
+    <div class="community__copy">
+      <h2 id="com-title">Fora do consultório, a conversa continua.</h2>
+      <p>Dicas para exercitar a mente em casa, desafios, palestras, oficinas e histórias de quem passou pela clínica. Tudo isso acontece também no nosso Instagram.</p>
+      <ul class="pills">
+        <li>Dicas</li><li>Desafios</li><li>Oficinas</li><li>Palestras</li><li>Eventos</li><li>Depoimentos</li>
+      </ul>
+      <a class="btn btn--ink" href="https://www.instagram.com/clinicaestimulosoficial/" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
+        Seguir @clinicaestimulosoficial
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DÚVIDAS ============ -->
+<section class="faq" id="duvidas" aria-labelledby="faq-title">
+  <div class="wrap faq__grid">
+    <div>
+      <h2 id="faq-title">Dúvidas frequentes</h2>
+      <p class="faq__aside">Não encontrou a sua? Mande uma mensagem e a equipe responde.</p>
+      <button class="btn btn--ghost" data-open-flow>Falar com a equipe</button>
+    </div>
+    <div class="faq__list">
+      <details>
+        <summary>Preciso de encaminhamento médico?</summary>
+        <p>Não é obrigatório. Se você já tiver laudos, exames ou relatórios de outros profissionais, traga para a primeira conversa: eles ajudam a montar o plano.</p>
+      </details>
+      <details>
+        <summary>A telereabilitação funciona tão bem quanto o presencial?</summary>
+        <p>Para muitos objetivos, sim. As sessões on-line seguem o mesmo método e usam materiais digitais. Basta um computador ou tablet e um ambiente tranquilo. Na primeira conversa indicamos o formato mais adequado.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo dura o tratamento?</summary>
+        <p>Depende dos objetivos e do ponto de partida. Trabalhamos com metas e reavaliações periódicas, assim você acompanha a evolução e sabe exatamente em que fase está.</p>
+      </details>
+      <details>
+        <summary>A família participa?</summary>
+        <p>Sempre que possível. Orientamos familiares e cuidadores para que as estratégias aprendidas nas sessões façam parte da rotina em casa.</p>
+      </details>
+      <details>
+        <summary>Vocês atendem por convênio?</summary>
+        <p>Consulte as condições atuais pelo WhatsApp. A equipe explica valores, formas de pagamento e emissão de recibos para reembolso.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="final">
+  <canvas class="final__net" id="net" aria-hidden="true"></canvas>
+  <div class="wrap final__inner">
+    <h2>Vamos cuidar da sua mente, ou da mente de quem você ama?</h2>
+    <p>Responda algumas perguntas rápidas e continue a conversa com a equipe pelo WhatsApp.</p>
+    <button class="btn btn--spark btn--lg" data-open-flow>Começar agora</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div>
+      <a href="#top" class="brand brand--light" aria-label="Clínica Estímulos, voltar ao início">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 42 L28 20 L48 30" /><circle cx="14" cy="42" r="6" /><circle cx="28" cy="20" r="6" /><circle class="spark" cx="48" cy="30" r="7.5" /></svg>
+        <span class="brand__name">Estímulos<small>reabilitação e estimulação cognitiva</small></span>
+      </a>
+      <p class="foot__about">Clínica multiprofissional de reabilitação e estimulação cognitiva para jovens, adultos e idosos.</p>
+    </div>
+    <div>
+      <h3>Navegue</h3>
+      <ul><li><a href="#fases">Para quem</a></li><li><a href="#tratamentos">Tratamentos</a></li><li><a href="#jornada">Como funciona</a></li><li><a href="#duvidas">Dúvidas</a></li></ul>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <ul>
+        <li><button class="linklike" data-open-flow>WhatsApp</button></li>
+        <li><a href="https://www.instagram.com/clinicaestimulosoficial/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.threads.com/@clinicaestimulosoficial" target="_blank" rel="noopener">Threads</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot__base">
+    <span>© 2026 Clínica Estímulos. Todos os direitos reservados.</span>
+    <span>Atendimento presencial e on-line</span>
+  </div>
+</footer>
+
+<!-- Botão flutuante -->
+<button class="fab" data-open-flow aria-label="Conversar pelo WhatsApp">
+  <span class="fab__ring"></span>
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3Zm7.6 18.1c-.3.9-1.8 1.7-2.5 1.8-.6.1-1.5.1-2.4-.2-.5-.2-1.3-.4-2.2-.8-3.8-1.6-6.3-5.4-6.5-5.7-.2-.3-1.5-2-1.5-3.9s1-2.8 1.3-3.2c.4-.4.8-.5 1-.5h.8c.2 0 .6-.1.9.7.3.8 1.1 2.7 1.2 2.9.1.2.2.4 0 .7-.1.3-.2.5-.4.7l-.6.7c-.2.2-.4.4-.2.8.2.4 1 1.7 2.2 2.7 1.5 1.3 2.8 1.7 3.2 1.9.4.2.6.2.8-.1.2-.3 1-1.1 1.2-1.5.3-.4.5-.3.9-.2.4.1 2.3 1.1 2.7 1.3.4.2.7.3.8.5.1.1.1.9-.2 1.8Z"/></svg>
+</button>
+
+<!-- ============ FLOW / POPUP ============ -->
+<div class="flow" id="flow" role="dialog" aria-modal="true" aria-labelledby="flow-q" hidden>
+  <div class="flow__backdrop" data-close-flow></div>
+  <div class="flow__card">
+    <button class="flow__x" data-close-flow aria-label="Fechar"><span></span><span></span></button>
+
+    <aside class="flow__map" aria-label="Resumo das respostas">
+      <p class="flow__map-title">Seu mapa de conexões</p>
+      <ol class="nodes" id="nodes">
+        <li data-n="0"><i></i><div><b>Para quem</b><span>aguardando</span></div></li>
+        <li data-n="1"><i></i><div><b>Fase da vida</b><span>aguardando</span></div></li>
+        <li data-n="2"><i></i><div><b>Motivo</b><span>aguardando</span></div></li>
+        <li data-n="3"><i></i><div><b>Histórico</b><span>aguardando</span></div></li>
+        <li data-n="4"><i></i><div><b>Formato</b><span>aguardando</span></div></li>
+        <li data-n="5"><i></i><div><b>Contato</b><span>aguardando</span></div></li>
+      </ol>
+      <p class="flow__map-foot">Suas respostas viram uma mensagem pronta no WhatsApp da clínica.</p>
+    </aside>
+
+    <div class="flow__main">
+      <div class="flow__progress"><span id="flow-bar"></span></div>
+      <form id="flow-form" novalidate>
+        <!-- Step 0 -->
+        <fieldset class="fstep is-on" data-step="0" data-key="paraQuem" data-type="single">
+          <legend class="fstep__q" id="flow-q">Para quem é o cuidado?</legend>
+          <p class="fstep__hint">Escolha uma opção para seguir.</p>
+          <div class="opts">
+            <button type="button" class="opt" data-v="Para mim"><span class="opt__glyph">◐</span>Para mim</button>
+            <button type="button" class="opt" data-v="Para meu filho ou filha"><span class="opt__glyph">◑</span>Para meu filho ou filha</button>
+            <button type="button" class="opt" data-v="Para meu pai, mãe ou avós"><span class="opt__glyph">◒</span>Para meu pai, mãe ou avós</button>
+            <button type="button" class="opt" data-v="Para outra pessoa"><span class="opt__glyph">◓</span>Para outra pessoa</button>
+          </div>
+        </fieldset>
+        <!-- Step 1 -->
+        <fieldset class="fstep" data-step="1" data-key="fase" data-type="single">
+          <legend class="fstep__q">Em qual fase da vida está essa pessoa?</legend>
+          <p class="fstep__hint">Isso ajuda a direcionar para o profissional certo.</p>
+          <div class="opts opts--3">
+            <button type="button" class="opt opt--tall" data-v="Jovem"><span class="opt__big">Jovem</span><small>adolescentes e jovens adultos</small></button>
+            <button type="button" class="opt opt--tall" data-v="Adulto"><span class="opt__big">Adulto</span><small>vida profissional e familiar</small></button>
+            <button type="button" class="opt opt--tall" data-v="Idoso"><span class="opt__big">Idoso</span><small>60 anos ou mais</small></button>
+          </div>
+        </fieldset>
+        <!-- Step 2 -->
+        <fieldset class="fstep" data-step="2" data-key="motivo" data-type="multi">
+          <legend class="fstep__q">O que motivou a busca?</legend>
+          <p class="fstep__hint">Pode marcar mais de uma opção.</p>
+          <div class="tags">
+            <button type="button" class="tag" data-v="Esquecimentos frequentes">Esquecimentos frequentes</button>
+            <button type="button" class="tag" data-v="Dificuldade de atenção ou TDAH">Dificuldade de atenção ou TDAH</button>
+            <button type="button" class="tag" data-v="Dificuldades de aprendizagem">Dificuldades de aprendizagem</button>
+            <button type="button" class="tag" data-v="Recuperação após AVC ou lesão">Recuperação após AVC ou lesão</button>
+            <button type="button" class="tag" data-v="Alzheimer ou outra demência">Alzheimer ou outra demência</button>
+            <button type="button" class="tag" data-v="Parkinson ou condição neurológica">Parkinson ou condição neurológica</button>
+            <button type="button" class="tag" data-v="Prevenção e mente ativa">Prevenção e mente ativa</button>
+            <button type="button" class="tag" data-v="Avaliação neuropsicológica">Preciso de avaliação neuropsicológica</button>
+          </div>
+          <div class="fstep__nav"><button type="button" class="btn btn--ghost" data-back>Voltar</button><button type="button" class="btn btn--ink" data-next disabled>Continuar</button></div>
+        </fieldset>
+        <!-- Step 3 -->
+        <fieldset class="fstep" data-step="3" data-key="historico" data-type="single">
+          <legend class="fstep__q">Já existe algum diagnóstico ou encaminhamento?</legend>
+          <p class="fstep__hint">Não tem problema se ainda não houver.</p>
+          <div class="opts">
+            <button type="button" class="opt" data-v="Já tenho laudo ou diagnóstico"><span class="opt__glyph">✦</span>Já tenho laudo ou diagnóstico</button>
+            <button type="button" class="opt" data-v="Tenho encaminhamento médico"><span class="opt__glyph">✧</span>Tenho encaminhamento médico</button>
+            <button type="button" class="opt" data-v="Ainda não, quero entender melhor"><span class="opt__glyph">○</span>Ainda não, quero entender melhor</button>
+          </div>
+          <div class="fstep__nav"><button type="button" class="btn btn--ghost" data-back>Voltar</button></div>
+        </fieldset>
+        <!-- Step 4 -->
+        <fieldset class="fstep" data-step="4" data-key="formato" data-type="single">
+          <legend class="fstep__q">Qual formato combina mais com você?</legend>
+          <p class="fstep__hint">Dá para mudar depois, combinando com a equipe.</p>
+          <div class="opts">
+            <button type="button" class="opt" data-v="Presencial na clínica"><span class="opt__glyph">⌂</span>Presencial na clínica</button>
+            <button type="button" class="opt" data-v="Telereabilitação on-line"><span class="opt__glyph">▭</span>Telereabilitação on-line</button>
+            <button type="button" class="opt" data-v="Oficinas em grupo"><span class="opt__glyph">⁂</span>Oficinas em grupo</button>
+            <button type="button" class="opt" data-v="Ainda não sei"><span class="opt__glyph">?</span>Ainda não sei</button>
+          </div>
+          <div class="fstep__nav"><button type="button" class="btn btn--ghost" data-back>Voltar</button></div>
+        </fieldset>
+        <!-- Step 5 -->
+        <fieldset class="fstep" data-step="5" data-key="contato" data-type="contact">
+          <legend class="fstep__q">Para finalizar, como podemos te chamar?</legend>
+          <p class="fstep__hint">Usamos esses dados só para responder você.</p>
+          <div class="fields">
+            <label class="field"><span>Seu nome</span><input type="text" id="f-nome" autocomplete="name" placeholder="Como prefere ser chamado(a)" required></label>
+            <label class="field"><span>WhatsApp</span><input type="tel" id="f-tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" required></label>
+            <div class="field"><span>Melhor período para retorno</span>
+              <div class="seg" id="f-periodo">
+                <button type="button" data-v="Manhã" class="is-on">Manhã</button>
+                <button type="button" data-v="Tarde">Tarde</button>
+                <button type="button" data-v="Noite">Noite</button>
+              </div>
+            </div>
+          </div>
+          <p class="fstep__err" id="f-err" role="alert"></p>
+          <div class="fstep__nav"><button type="button" class="btn btn--ghost" data-back>Voltar</button><button type="submit" class="btn btn--spark">Enviar e abrir WhatsApp</button></div>
+        </fieldset>
+      </form>
+
+      <!-- Sucesso -->
+      <div class="done" id="done" hidden>
+        <div class="done__mark" aria-hidden="true">
+          <span class="done__ring"></span><span class="done__ring d2"></span>
+          <svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><path d="M25 41 L36 52 L56 30"/></svg>
+        </div>
+        <h3 class="done__title" id="done-title">Tudo certo!</h3>
+        <p class="done__text">Suas respostas foram organizadas em uma mensagem e enviadas para o WhatsApp da Clínica Estímulos. Se a conversa não abriu, toque no botão abaixo.</p>
+        <div class="done__btns">
+          <a class="btn btn--spark" id="done-wa" href="#" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>
+            Ir para o WhatsApp
+          </a>
+          <button class="btn btn--ghost" id="done-redo">Refazer formulário</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
