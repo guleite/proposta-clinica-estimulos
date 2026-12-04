@@ -24,12 +24,14 @@ $$('.nav a').forEach(a => a.addEventListener('click', () => { burger.setAttribut
 
 /* ---------- hero: sinapses ---------- */
 (() => {
-  const vis = $('.hero__visual'), svg = $('#synapses'), chips = $$('.chip', vis);
+  const vis = $('.hero__visual'), svg = $('#synapses'), allChips = $$('.chip', vis);
+  let chips = allChips;
   const NS = 'http://www.w3.org/2000/svg';
   let paths = [], hub;
 
   function build() {
     svg.innerHTML = '';
+    chips = allChips.filter(c => getComputedStyle(c).display !== 'none'); // no celular alguns chips ficam ocultos
     const r = vis.getBoundingClientRect();
     svg.setAttribute('viewBox', `0 0 ${r.width} ${r.height}`);
     const hx = r.width * 0.53, hy = r.height * 0.5, vw = document.documentElement.clientWidth;
@@ -245,6 +247,7 @@ $$('.nav a').forEach(a => a.addEventListener('click', () => { burger.setAttribut
   function render(dir = 1) {
     steps.forEach((s, i) => { s.classList.toggle('is-on', i === cur); s.classList.toggle('is-back', i === cur && dir < 0); });
     nodes.forEach((n, i) => { n.classList.toggle('is-current', i === cur); });
+    $('#flow-steplabel').textContent = `Etapa ${cur + 1} de ${steps.length}: ${$('b', nodes[cur]).textContent}`;
     bar.style.width = (cur / steps.length * 100) + '%';
     const q = $('.fstep__q', steps[cur]); q.id = 'flow-q';
     steps.forEach((s, i) => { if (i !== cur) $('.fstep__q', s).removeAttribute('id'); });
@@ -321,6 +324,7 @@ $$('.nav a').forEach(a => a.addEventListener('click', () => { burger.setAttribut
     $('#done-wa').href = waUrl;
     $('#done-title').textContent = `Tudo certo, ${data.nome.split(' ')[0]}!`;
 
+    $('#flow-steplabel').textContent = 'Tudo pronto';
     form.hidden = true; done.hidden = false; $('#done-wa').focus({ preventScroll: true });
     window.open(waUrl, '_blank', 'noopener');
   });
